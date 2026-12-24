@@ -2,28 +2,32 @@ package main
 
 import "fmt"
 
+const LoginToken string = "ghkkdkhf" //public
+
 func main() {
 
-	var name string
-	var age int
-	var city string
-	var goal string
+	var isLoggedIn string = "hitesh"
+	fmt.Println(isLoggedIn)
+	fmt.Printf("Variable is of Type: %T \n", isLoggedIn)
 
-	fmt.Print("enter your name")
-	fmt.Scan(&name)
+	var smallFloat float64 = 255.4524624
+	fmt.Println(smallFloat)
+	fmt.Printf("variable is of type %T \n", smallFloat)
 
-	fmt.Print("enter your age")
-	fmt.Scan(&age)
+	//default values and some aliases
 
-	fmt.Print("enter your city")
-	fmt.Scan(&city)
+	var anothervariable int
+	fmt.Println(anothervariable)
+	fmt.Printf("variable is of type %T \n", anothervariable)
 
-	fmt.Print("enter your goal")
-	fmt.Scan(&goal)
+	var website = "Learncodeonline.in"
+	fmt.Println(website)
 
-	fmt.Println("\n------PERSONAL PROFILE------")
-	fmt.Println("Name:", name)
-	fmt.Println("Age:", age)
-	fmt.Println("City:", city)
-	fmt.Println("Goal:", goal)
+	// no var style
+
+	numberOfUser := 30000
+	fmt.Println(numberOfUser)
+
+	fmt.Println(LoginToken)
+	fmt.Printf("variable is of type %T \n", LoginToken)
 }
